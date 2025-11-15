@@ -5,7 +5,7 @@ int main() {
     char operator;
     int num1, num2, result;
 
-    printf("Enter any operator (+, -, *, /): ");
+    printf("Enter any operator (+, -, *, /, %): ");
     scanf("%c", &operator);
 
     printf("Enter two numbers: ");
@@ -37,8 +37,13 @@ int main() {
             }
             break;
 
+	 case '%':
+            result = num1 % num2;
+            printf("Result = %d\n", result);
+            break;
+
         default:
-            printf("Invalid operator! Please use +, -, *, or /.\n");
+            printf("Invalid operator! Please use +, -, *, /, or %.\n");
             break;
     }
 
